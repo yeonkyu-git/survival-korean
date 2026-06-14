@@ -4,28 +4,44 @@ import matter from "gray-matter";
 
 const CONTENT_DIR = path.join(process.cwd(), "content");
 
-export type Category = "culture" | "language" | "entertainment" | "travel-food";
+export type Category =
+  | "basics"
+  | "airport"
+  | "accommodation"
+  | "dining"
+  | "shopping"
+  | "emergency";
 
 export const CATEGORIES: { slug: Category; title: string; description: string }[] = [
   {
-    slug: "culture",
-    title: "Korean Culture & Etiquette",
-    description: "Customs, manners, and everyday culture explained for visitors and newcomers.",
+    slug: "basics",
+    title: "Greetings & Basic Phrases",
+    description: "The first words and polite expressions every traveler should know before landing.",
   },
   {
-    slug: "language",
-    title: "Korean Language & Slang",
-    description: "Useful phrases, slang, and expressions you'll hear in K-dramas and real life.",
+    slug: "airport",
+    title: "Airport & Transportation",
+    description: "What to say at immigration, in taxis, on the subway, and on buses.",
   },
   {
-    slug: "entertainment",
-    title: "K-Drama & K-Pop Guides",
-    description: "Beginner-friendly recommendations and guides to Korean entertainment.",
+    slug: "accommodation",
+    title: "Hotels & Stays",
+    description: "Checking in, asking for items, and handling problems at your accommodation.",
   },
   {
-    slug: "travel-food",
-    title: "Travel & Food",
-    description: "Travel tips, must-try dishes, and cafe recommendations across Korea.",
+    slug: "dining",
+    title: "Restaurants & Cafes",
+    description: "Ordering food and drinks, asking about ingredients, and paying the bill.",
+  },
+  {
+    slug: "shopping",
+    title: "Shopping",
+    description: "Asking prices, sizes, and trying things on while you shop.",
+  },
+  {
+    slug: "emergency",
+    title: "Emergencies & Asking for Help",
+    description: "Phrases for when you're lost, feeling unwell, or need help fast.",
   },
 ];
 

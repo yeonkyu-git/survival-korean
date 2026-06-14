@@ -7,11 +7,11 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "K-Culture Guide",
-    template: "%s | K-Culture Guide",
+    default: "Survival Korean",
+    template: "%s | Survival Korean",
   },
   description:
-    "Your friendly guide to Korean culture, language, food, travel, and entertainment for curious minds around the world.",
+    "Learn Korean for real travel situations, one conversation at a time — simple, situation-based phrases for absolute beginners.",
 };
 
 export default function RootLayout({

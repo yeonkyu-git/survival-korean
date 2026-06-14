@@ -10,9 +10,14 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          DEFAULT: "#c0392b",
-          dark: "#922b21",
-          light: "#e6b0aa",
+          DEFAULT: "#00C896",
+          dark: "#00A87E",
+          light: "#E6FBF4",
+        },
+        ink: {
+          DEFAULT: "#191F28",
+          muted: "#4E5968",
+          faint: "#8B95A1",
         },
       },
     },

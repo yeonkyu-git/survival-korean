@@ -2,7 +2,9 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { getAllPosts, getPostBySlug, getCategoryInfo } from "@/lib/content";
-import AdSlot from "@/components/AdSlot";
+import PhraseCard from "@/components/PhraseCard";
+
+const mdxComponents = { Phrase: PhraseCard };
 
 export function generateStaticParams() {
   return getAllPosts().map((post) => ({ slug: post.slug }));
@@ -36,19 +38,15 @@ export default async function BlogPostPage({
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-12">
-      <p className="text-xs font-semibold uppercase tracking-wide text-brand">
+      <p className="inline-block rounded-full bg-brand-light px-3 py-1 text-xs font-semibold uppercase tracking-wide text-brand-dark">
         {categoryInfo?.title ?? post.category}
       </p>
-      <h1 className="mt-2 text-3xl font-bold text-gray-900">{post.title}</h1>
-      <p className="mt-2 text-sm text-gray-400">{post.date}</p>
-
-      <AdSlot />
+      <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-ink">{post.title}</h1>
+      <p className="mt-2 text-sm text-ink-faint">{post.date}</p>
 
       <article className="prose prose-gray mt-8 max-w-none">
-        <MDXRemote source={post.content} />
+        <MDXRemote source={post.content} components={mdxComponents} />
       </article>
-
-      <AdSlot />
     </main>
   );
 }

@@ -2,19 +2,19 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Privacy policy for K-Culture Guide.",
+  description: "Privacy policy for Survival Korean.",
 };
 
 export default function PrivacyPolicyPage() {
   return (
     <main className="mx-auto max-w-3xl px-4 py-12">
-      <h1 className="text-3xl font-bold text-gray-900">Privacy Policy</h1>
+      <h1 className="text-3xl font-extrabold tracking-tight text-ink">Privacy Policy</h1>
       <div className="prose prose-gray mt-6 max-w-none">
         <p>Last updated: June 2026</p>
 
         <h2>Overview</h2>
         <p>
-          This Privacy Policy explains how K-Culture Guide ("we", "us", or "our")
+          This Privacy Policy explains how Survival Korean ("we", "us", or "our")
           handles information when you visit our website. We respect your privacy
           and aim to be transparent about the data practices on this site.
         </p>

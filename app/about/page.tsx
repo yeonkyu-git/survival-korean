@@ -2,27 +2,28 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Learn more about K-Culture Guide and what we cover.",
+  description: "Learn more about Survival Korean and what we cover.",
 };
 
 export default function AboutPage() {
   return (
     <main className="mx-auto max-w-3xl px-4 py-12">
-      <h1 className="text-3xl font-bold text-gray-900">About K-Culture Guide</h1>
+      <h1 className="text-3xl font-extrabold tracking-tight text-ink">About Survival Korean</h1>
       <div className="prose prose-gray mt-6 max-w-none">
         <p>
-          K-Culture Guide is a friendly resource for people around the world who are
-          curious about Korea — its culture, language, food, travel, and entertainment.
+          Survival Korean is a simple, free guide that teaches American travelers the
+          Korean phrases they actually need — organized by the real situations you'll
+          run into on a trip to Korea: airports, taxis, hotels, restaurants, shopping,
+          and more.
         </p>
         <p>
-          Whether you're planning a trip, picking up Korean phrases from your favorite
-          dramas, or just want to understand everyday customs a little better, our goal
-          is to explain things in a clear, approachable way for readers with no prior
-          background.
+          We assume zero prior knowledge of Korean. Every phrase comes with the Korean
+          text, an easy-to-read romanization, and a plain-English meaning, so you can
+          start using it right away — even on your first trip.
         </p>
         <p>
           We're a small, independent site and we're constantly adding new guides.
-          If there's a topic you'd love to see covered, feel free to{" "}
+          If there's a situation you'd love to see covered, feel free to{" "}
           <a href="/contact">get in touch</a>.
         </p>
       </div>

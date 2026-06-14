@@ -1,21 +1,18 @@
 import Link from "next/link";
 
 const navLinks = [
-  { href: "/culture", label: "Culture" },
-  { href: "/language", label: "Language" },
-  { href: "/entertainment", label: "Entertainment" },
-  { href: "/travel-food", label: "Travel & Food" },
+  { href: "/", label: "Home" },
   { href: "/about", label: "About" },
 ];
 
 export default function Header() {
   return (
-    <header className="border-b border-gray-200 bg-white">
+    <header className="sticky top-0 z-10 border-b border-gray-100 bg-white/80 backdrop-blur">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4">
-        <Link href="/" className="text-xl font-bold text-brand">
-          K-Culture Guide
+        <Link href="/" className="text-xl font-extrabold text-ink">
+          Survival <span className="text-brand">Korean</span>
         </Link>
-        <nav className="flex flex-wrap gap-4 text-sm font-medium text-gray-700">
+        <nav className="flex gap-6 text-sm font-medium text-ink-muted">
           {navLinks.map((link) => (
             <Link
               key={link.href}
